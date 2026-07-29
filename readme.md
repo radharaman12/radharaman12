@@ -1,59 +1,94 @@
-# 👋 Hi, I'm RadhaRaman
+# Hi 👋, I'm Radha Raman
 
-💻 Artificial Intelligence | Data Science | Web Developer
+## AI Engineer | Cloud & DevOps Enthusiast | Full Stack Developer
 
----
-
-## 🧑‍💻 About Me
-
-* 🎓 Passionate about **Computer Science and its real-world applications**
-* 📊 Interested in **Artificial Intelligence and data-driven decision making**
-* 🌐 Learning and building in **Web Development (MERN)**
-* 🔐 Exploring **Cybersecurity & Ethical Hacking fundamentals**
-* 🚀 Always learning by building projects
+I enjoy designing and building intelligent, scalable applications by combining Artificial Intelligence, Cloud Computing, DevOps, and Full Stack Development. I believe in learning through projects and continuously improving my engineering skills.
 
 ---
 
-## 🛠️ Skills
+## 🚀 About Me
+
+- 🎓 Computer Science Student
+- 🤖 Passionate about Artificial Intelligence and Machine Learning
+- ☁️ Exploring scalable cloud architectures with AWS
+- ⚙️ Learning and implementing DevOps practices
+- 💻 Strong interest in software engineering
+- 📚 Believe in learning by building real-world projects
+
+---
+
+# 🛠️ Tech Stack
+
+### 💻 Programming Languages
+
+- Java
+- Python
+- C / C++
+- JavaScript
+- SQL
 
 ### 🤖 Artificial Intelligence
 
-* Machine Learning (ML)
-* Deep Learning
-* Computer Vision
-* Natural Language Processing (NLP)
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Natural Language Processing
 
 ### 📊 Data Science
 
-* Data Cleaning & Preprocessing
-* Exploratory Data Analysis (EDA)
-* Visualization
-* Power BI
+- Data Cleaning
+- Data Analysis
+- Feature Engineering
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- Power BI
 
 ### 🌐 Web Development
 
-* MERN Stack
-* HTML, CSS, JavaScript (Basics)
+- React
+- Node.js
+- Express.js
+- MongoDB
+- FastAPI
+- HTML
+- CSS
+- JavaScript
 
-### 🔐 Cybersecurity
+### ☁️ Cloud Computing
 
-* Ethical Hacking
-* Networking Fundamentals
+- AWS
+- EC2
+- S3
+- IAM
+- VPC
+- Lambda
+- CloudWatch
 
----
+### ⚙️ DevOps
 
-## 🌱 Currently Working On
+- Git / GitHub
+- Linux & Shell Scripting
+- Docker
+- Kubernetes
+- CI/CD (Jenkins)
+- Infrastructure as Code (IaC)
 
-* Building projects in **Artificial Intelligence, Data Science, and Web Development**
-* Exploring **Cloud Computing (AWS)**
-* Applying concepts through hands-on development
+### 📚 Computer Science
+
+- Data Structures & Algorithms (Java)
+- Object-Oriented Programming (OOP)
+- Database Management Systems (DBMS)
+- Operating Systems
+- Computer Networks
+- Computer Architecture & Design
 
 ---
 
 ## 📫 Connect With Me
 
-* LinkedIn: [LinkedIn](https://www.linkedin.com/in/radha-raman12/)
-* Email: radharaman120506@gmail.com
+- 💼 **LinkedIn:** https://www.linkedin.com/in/radha-raman12/
+- 📧 **Email:** radharaman120506@gmail.com
+
 ---
 
-⭐ *“Learning by building and improving every day.”*
+> **"Build. Learn. Improve. Repeat."**
