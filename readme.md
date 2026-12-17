@@ -16,9 +16,9 @@ Computer Science undergraduate focused on building functional, production-grade 
 
 ### 🚀 Featured Projects
 - **[TouchLess](https://github.com/radharaman12/touchless)** — Computer Vision-based gesture control system for hands-free interaction.
-- **[KIDS_OS](https://github.com/radharaman12/KIDS_OS)** — Kernel-level Intrusion Detection System focused on OS security and low-level system monitoring.
-- **[Patient-Management-API](https://github.com/radharaman12/patient-management-api)** — Structured backend REST API built for healthcare data management.
 - **[CropPredictor](https://github.com/radharaman12/CropPredictor)** — Machine Learning model for data-driven crop recommendation and agricultural prediction.
+- **[Patient-Management-API](https://github.com/radharaman12/patient-management-api)** — Structured backend REST API built for healthcare data management.
+- **[KIDS_OS](https://github.com/radharaman12/KIDS_OS)** — Kernel-level Intrusion Detection System focused on OS security and low-level system monitoring.
 - **[Energy-Consumption](https://github.com/radharaman12/Energy-consumption)** — Data Science and ML project focused on analyzing and forecasting energy usage patterns.
 - **[DSA-Tracker](https://github.com/radharaman12/DSA-Tracker)** — Structured repository tracking Data Structures & Algorithms practice and problem-solving progress.
 
