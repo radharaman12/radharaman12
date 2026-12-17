@@ -1,94 +1,43 @@
-# Hi 👋, I'm Radha Raman
+# Hi, I'm Radha Raman 👋
 
-## AI Engineer | Cloud & DevOps Enthusiast | Full Stack Developer
+**Software Engineer | Applied AI & Machine Learning | Full-Stack & Cloud/DevOps**
 
-I enjoy designing and building intelligent, scalable applications by combining Artificial Intelligence, Cloud Computing, DevOps, and Full Stack Development. I believe in learning through projects and continuously improving my engineering skills.
-
----
-
-## 🚀 About Me
-
-- 🎓 Computer Science Student
-- 🤖 Passionate about Artificial Intelligence and Machine Learning
-- ☁️ Exploring scalable cloud architectures with AWS
-- ⚙️ Learning and implementing DevOps practices
-- 💻 Strong interest in software engineering
-- 📚 Believe in learning by building real-world projects
+Computer Science undergraduate focused on building functional, production-grade software from first principles. I work across **Backend Engineering**, **Applied Machine Learning**, and **Cloud/DevOps**, turning models and ideas into scalable, containerized applications.
 
 ---
 
-# 🛠️ Tech Stack
-
-### 💻 Programming Languages
-
-- Java
-- Python
-- C / C++
-- JavaScript
-- SQL
-
-### 🤖 Artificial Intelligence
-
-- Machine Learning
-- Deep Learning
-- Computer Vision
-- Natural Language Processing
-
-### 📊 Data Science
-
-- Data Cleaning
-- Data Analysis
-- Feature Engineering
-- Exploratory Data Analysis (EDA)
-- Data Visualization
-- Power BI
-
-### 🌐 Web Development
-
-- React
-- Node.js
-- Express.js
-- MongoDB
-- FastAPI
-- HTML
-- CSS
-- JavaScript
-
-### ☁️ Cloud Computing
-
-- AWS
-- EC2
-- S3
-- IAM
-- VPC
-- Lambda
-- CloudWatch
-
-### ⚙️ DevOps
-
-- Git / GitHub
-- Linux & Shell Scripting
-- Docker
-- Kubernetes
-- CI/CD (Jenkins)
-- Infrastructure as Code (IaC)
-
-### 📚 Computer Science
-
-- Data Structures & Algorithms (Java)
-- Object-Oriented Programming (OOP)
-- Database Management Systems (DBMS)
-- Operating Systems
-- Computer Networks
-- Computer Architecture & Design
+### 🎯 Current Focus
+- **Applied AI & ML Engineering:** Building end-to-end ML/DL pipelines, Computer Vision systems, and NLP tools deployed via **FastAPI**.
+- **Backend & Full-Stack Development:** Designing RESTful APIs and web applications using **Java (Spring Boot)**, **Node.js**, **React**, and **MongoDB**.
+- **Cloud & DevOps:** Containerizing and deploying scalable services with **Docker**, **Kubernetes**, **CI/CD**, and **AWS**.
+- **Systems & Problem Solving:** Actively sharpening **Data Structures & Algorithms (Java)**, System Design, and low-level architecture.
 
 ---
 
-## 📫 Connect With Me
-
-- 💼 **LinkedIn:** https://www.linkedin.com/in/radha-raman12/
-- 📧 **Email:** radharaman120506@gmail.com
+### 🚀 Featured Projects
+- **[touchless](https://github.com/radharaman12/touchless)** — Computer Vision-based gesture control system for hands-free interaction.
+- **[patient-management-api](https://github.com/radharaman12/patient-management-api)** — Structured backend REST API built for healthcare data management.
+- **[insurance-premium-predictor](https://github.com/radharaman12/insurance-premium-predictor)** — End-to-end Machine Learning model and API for predicting insurance costs.
+- **[Text-Summarizer](https://github.com/radharaman12/Text-Summarizer)** — NLP pipeline for automated text summarization.
+- **[Dockerized-Weather-App](https://github.com/radharaman12/Dockerized-Weather-App)** — Containerized web application demonstrating Docker and deployment workflows.
+- **[DSA-Tracker](https://github.com/radharaman12/DSA-Tracker)** — Structured repository tracking Data Structures & Algorithms practice in Java.
 
 ---
 
-> **"Build. Learn. Improve. Repeat."**
+### 🛠️ Tech Stack
+
+| Domain | Technologies & Keywords |
+| :--- | :--- |
+| **Languages** | Java, Python, C/C++, JavaScript, SQL |
+| **AI / ML & Data** | Machine Learning, Deep Learning, Computer Vision, NLP, EDA, Feature Engineering, Power BI |
+| **Web & APIs** | FastAPI, React, Node.js, Express.js, MongoDB, Spring Boot (Learning), REST APIs |
+| **Cloud & DevOps** | AWS (EC2, S3, IAM, VPC, Lambda, CloudWatch), Docker, Kubernetes, Jenkins (CI/CD), Linux, Git |
+| **Core CS** | Data Structures & Algorithms (Java), OOP, DBMS, Operating Systems, Computer Networks |
+
+---
+
+### 📫 Connect With Me
+- **LinkedIn:** [linkedin.com/in/radha-raman12](https://www.linkedin.com/in/radha-raman12/)
+- **Email:** [radharaman120506@gmail.com](mailto:radharaman120506@gmail.com)
+
+*Open to Software Engineering, Backend, and AI/ML Internship opportunities.*
