@@ -10,16 +10,16 @@ Computer Science undergraduate focused on building functional, production-grade 
 - **Applied AI & ML Engineering:** Building end-to-end ML/DL pipelines, Computer Vision systems, and predictive models deployed via **FastAPI**.
 - **Backend & Full-Stack Development:** Designing RESTful APIs and web applications using **Node.js**, **Express.js**, **React**, and **MongoDB**.
 - **Cloud & DevOps:** Containerizing and deploying scalable services with **Docker**, **Kubernetes**, **CI/CD**, and **AWS**.
-- **Systems & Problem Solving:** Actively sharpening **Data Structures & Algorithms (Java)**, **System Design**, and low-level architecture.
+- **Systems & Problem Solving:** Actively sharpening **Data Structures & Algorithms**, **System Design**, and low-level architecture.
 
 ---
 
 ### 🚀 Featured Projects
-- **[touchless](https://github.com/radharaman12/touchless)** — Computer Vision-based gesture control system for hands-free interaction.
+- **[TouchLess](https://github.com/radharaman12/touchless)** — Computer Vision-based gesture control system for hands-free interaction.
 - **[KIDS_OS](https://github.com/radharaman12/KIDS_OS)** — Kernel-level Intrusion Detection System focused on OS security and low-level system monitoring.
-- **[patient-management-api](https://github.com/radharaman12/patient-management-api)** — Structured backend REST API built for healthcare data management.
+- **[Patient-Management-API](https://github.com/radharaman12/patient-management-api)** — Structured backend REST API built for healthcare data management.
 - **[CropPredictor](https://github.com/radharaman12/CropPredictor)** — Machine Learning model for data-driven crop recommendation and agricultural prediction.
-- **[Energy-consumption](https://github.com/radharaman12/Energy-consumption)** — Data Science and ML project focused on analyzing and forecasting energy usage patterns.
+- **[Energy-Consumption](https://github.com/radharaman12/Energy-consumption)** — Data Science and ML project focused on analyzing and forecasting energy usage patterns.
 - **[DSA-Tracker](https://github.com/radharaman12/DSA-Tracker)** — Structured repository tracking Data Structures & Algorithms practice and problem-solving progress.
 
 ---
