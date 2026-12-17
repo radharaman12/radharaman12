@@ -30,6 +30,7 @@ Computer Science undergraduate focused on building functional, production-grade 
 | :--- | :--- |
 | **Languages** | Python, Java, C/C++, JavaScript, SQL |
 | **AI/ML & Data** | TensorFlow, Scikit-learn, OpenCV, NLP, Pandas, NumPy, Matplotlib, Power BI |
+| **Big Data & Databases** | Apache Hadoop, Hive, HBase, Cassandra, MongoDB |
 | **Web & APIs** | FastAPI, React, Node.js, Express.js, MongoDB, REST APIs |
 | **Cloud & DevOps** | AWS (EC2, S3, IAM, VPC, Lambda, CloudWatch), Docker, Kubernetes, Jenkins (CI/CD), Linux, Git |
 | **Core CS** | Data Structures & Algorithms (Java), System Design, OOP, DBMS, Operating Systems, Computer Networks |
